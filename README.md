@@ -8,8 +8,9 @@ Experience includes enterprise software development, contract work, and full-sta
 
 ## Experience
 
-* **Software Developer** — OskyApp
+* **Software Engineer Intern** — William Penn University
 * **Application Developer Intern** — Homesteaders Life Company
+* **Software Engineer Intern** - VTEX
 
 ## Tech
 
